@@ -1,0 +1,50 @@
+=== HUGO 7.4.5 `format --fastformat -b 512` on WD120EFAX-68UNTN0 fw 81.00A81 (healthy test drive)
+23:41:50.711042 ATA C3h feature 05  (tunnel init)
+23:41:50.711385 ATA C3h feature 01  SCSI CDB -> 12 01 03 00 c0 00 00 00 00 00 00 00
+23:41:50.711749 ATA C3h feature 02  data-in  
+23:41:50.711997 ATA C3h feature 05  (tunnel init)
+23:41:50.712358 ATA C3h feature 01  SCSI CDB -> 12 01 03 00 c0 00 00 00 00 00 00 00
+23:41:50.712650 ATA C3h feature 02  data-in  00 03 00 bc 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 31 2e 30 31 48 30 31 00 00 00 00 32 42 30 31 57 32 34 30 30 30 30 01
+23:41:50.715772 ATA C3h feature 05  (tunnel init)
+23:41:50.716100 ATA C3h feature 01  SCSI CDB -> 12 01 03 00 c0 00 00 00 00 00 00 00
+23:41:50.716329 ATA C3h feature 02  data-in  00 03 01 0c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 31 2e 30 31 48 30 31 00 00 00 00 33 37 30 31 57 31 30 38 30 30 30 02
+23:41:51.174775 ATA C3h feature 05  (tunnel init)
+23:41:51.175107 ATA C3h feature 01  SCSI CDB -> 5a 10 00 00 00 00 00 00 00 00 00 00
+23:41:51.175404 ATA C3h feature 02  execute, no data
+23:41:51.175811 ATA C3h feature 01  SCSI CDB -> 1a 00 00 ff 02 00 00 00 00 00 00 00
+23:41:51.176106 ATA C3h feature 02  data-in  1d 00 00 00
+23:41:51.176533 ATA C3h feature 01  SCSI CDB -> 1a 00 00 ff 1e 00 00 00 00 00 00 00
+23:41:51.176828 ATA C3h feature 02  data-in  1d 00 10 08 ff ff ff ff 00 00 02 00 c0 ff 00 0e 00 00 00 02 00 00 00 00 00 78 16 14 00 00 00 00
+23:41:51.177242 ATA C3h feature 01  SCSI CDB -> 55 10 00 00 00 00 00 00 2a 00 00 00
+23:41:51.177548 ATA C3h feature 02  data-out 00 00 00 00 01 00 00 10 00 00 00 05 75 00 00 00 00 00 00 00 00 00 02 00 c0 ff 00 0e 00 00 00 02 00 00 00 00 00 78 16 14 08
+23:41:51.178808 ATA C3h feature 01  SCSI CDB -> 04 18 00 00 00 00 00 00 00 00 00 00
+23:41:51.179110 ATA C3h feature 02  data-out 00 b2
+23:41:51.461829 ATA C3h feature 03  sense 72 02 04 04  UEC f504
+23:42:38.576767 ATA C3h feature 03  sense 72 00 00 00  UEC 0000
+   (sense polled 48 times, once per second)
+
+=== HUGO 7.4.5 `format --fastformat -b 512` on WD141KRYZ-01C66B0 fw 01.01H01 (the degraded drive, UEC FF14)
+23:46:32.004319 ATA C3h feature 05  (tunnel init)
+23:46:32.004648 ATA C3h feature 01  SCSI CDB -> 12 01 03 00 c0 00 00 00 00 00 00 00
+23:46:32.004969 ATA C3h feature 02  data-in  
+23:46:32.005274 ATA C3h feature 05  (tunnel init)
+23:46:32.005624 ATA C3h feature 01  SCSI CDB -> 12 01 03 00 c0 00 00 00 00 00 00 00
+23:46:32.005907 ATA C3h feature 02  data-in  00 03 00 bc 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 30 31 2e 30 31 48 30 31 00 00 00 00 32 42 30 31 57 32 34 30 30 30 30 01
+23:46:32.009102 ATA C3h feature 05  (tunnel init)
+23:46:32.009455 ATA C3h feature 01  SCSI CDB -> 12 01 03 00 c0 00 00 00 00 00 00 00
+23:46:32.009719 ATA C3h feature 02  data-in  
+23:46:32.496674 ATA C3h feature 05  (tunnel init)
+23:46:32.497033 ATA C3h feature 01  SCSI CDB -> 5a 10 00 00 00 00 00 00 00 00 00 00
+23:46:32.497320 ATA C3h feature 02  execute, no data
+23:46:32.498145 ATA C3h feature 01  SCSI CDB -> 1a 00 00 ff 02 00 00 00 00 00 00 00
+23:46:32.498439 ATA C3h feature 02  data-in  1d 00 00 00
+23:46:32.499275 ATA C3h feature 01  SCSI CDB -> 1a 00 00 ff 1e 00 00 00 00 00 00 00
+23:46:32.499567 ATA C3h feature 02  data-in  1d 00 10 08 ff ff ff ff 00 00 02 00 c0 ff 00 0e 00 00 00 02 00 00 00 00 00 78 16 14 00 00 00 00
+23:46:32.500398 ATA C3h feature 01  SCSI CDB -> 55 10 00 00 00 00 00 00 2a 00 00 00
+23:46:32.500689 ATA C3h feature 02  data-out 00 00 00 00 01 00 00 10 00 00 00 06 5d e0 00 00 00 00 00 00 00 00 02 00 c0 ff 00 0e 00 00 00 02 00 00 00 00 00 78 16 14 08
+23:46:32.501736 ATA C3h feature 01  SCSI CDB -> 04 18 00 00 00 00 00 00 00 00 00 00
+23:46:32.502031 ATA C3h feature 02  data-out 00 b2
+23:46:32.760904 ATA C3h feature 03  sense 72 02 04 04  UEC f504
+23:48:01.017897 ATA C3h feature 03  sense 72 00 00 00  UEC 0000
+   (sense polled 89 times, once per second)
+

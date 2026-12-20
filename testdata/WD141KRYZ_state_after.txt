@@ -1,0 +1,7 @@
+drive      : WDC WD  141KRYZ-01C66B0 W2409RHG55WL
+firmware   : 01.01H01 | build 07/16/19 16:59:40
+op state   : 5  OM_NORMAL
+func mode  : 0x00011000
+degraded   : 0x0000  (none)
+broken     : 0x0000
+blocks     : 27344764928 x 512 bytes
